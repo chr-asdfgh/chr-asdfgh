@@ -39,7 +39,7 @@ then debug all three at once.
 ### 🧰 Toolchain
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,js,html,php,arduino" alt="C, C++, C#, Python, JavaScript, HTML, PHP, Arduino" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,html,php,arduino" alt="C, C++, C#, JavaScript, HTML, PHP, Arduino" />
 </p>
 
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
